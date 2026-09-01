@@ -34,3 +34,9 @@ mod tests {
         assert_eq!(greet_all(&["a", "b"]), ["Hello, a!", "Hello, b!"]);
     }
 }
+
+/// A greeting at the top of the voice.
+#[must_use]
+pub fn yell(name: &str) -> String {
+    greet(name)
+}
